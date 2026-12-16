@@ -1,0 +1,51 @@
+{
+    "variant": 46,
+    "route": "R04",
+    "algorithm": "Dijkstra",
+    "neighbors": 8,
+    "heuristic_weight": 0.0,
+    "offsets": [
+        [
+            5.8,
+            0.8
+        ],
+        [
+            8.2,
+            0.2
+        ],
+        [
+            8.0,
+            -0.8
+        ],
+        [
+            5.2,
+            -0.1
+        ],
+        [
+            5.5,
+            0.8
+        ]
+    ],
+    "clearance_m": 0.7,
+    "max_speed_mps": 0.6,
+    "tolerance_m": 0.2,
+    "experiment_speeds_mps": [
+        0.4,
+        0.6,
+        0.8
+    ],
+    "smoothing": "until_stable",
+    "takeoff_height_m": 2.0,
+    "control_hz": 5.0,
+    "timeout_s": {
+        "startup": 60.0,
+        "service": 15.0,
+        "takeoff": 90.0,
+        "segment": 120.0,
+        "mission": 600.0,
+        "replan": 20.0,
+        "landing": 90.0
+    },
+    "waypoint_tolerance_m": 0.1,
+    "recovery_tolerance_m": 0.05
+}
